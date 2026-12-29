@@ -69,12 +69,14 @@ Semua data bersifat sintetis dan diberi tanda SIMULASI. Centang kotak hanya sete
 - [ ] Kotak masuk Keuangan: Terkirim, Dibaca, Ambil tugas, Mulai proses, dan Selesai sebagai peristiwa terpisah (uji U21)
 - [ ] Dua petugas berebut satu tugas menghasilkan satu PIC utama (uji U21)
 
-## H. Layar ponsel
+## H. Aplikasi HP (mobile)
 
+- [x] Teknologi aplikasi HP dipilih: React Native dengan Expo (keputusan Michael, 29 Desember 2026)
+- [x] Kerangka aplikasi HP di folder `mobile/`: layar navigasi dan health check; bundel Android dan iOS berhasil diekspor (uji bundel, bukan uji di perangkat)
 - [ ] Navigasi bawah: Beranda, Kotak Tugas, Pengajuan Saya, Notifikasi, Akun
-- [ ] Uji tampilan di browser ponsel (simulasi)
+- [ ] Uji tampilan di simulator atau emulator (simulasi)
 - [ ] Uji U22 untuk aplikasi aktif, latar belakang, tertutup, tanpa izin push, luring, dan pindah akun (simulasi)
-- [ ] Uji Android dan iOS pada perangkat nyata: **belum dilakukan**, dicatat terpisah
+- [ ] Uji Android dan iOS pada perangkat nyata: **belum dilakukan**, dicatat terpisah. Build iOS membutuhkan Mac atau layanan build cloud.
 
 ## I. Serah terima Tahap 1
 

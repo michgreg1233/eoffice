@@ -1,0 +1,20 @@
+{
+  "expo": {
+    "name": "E-Office CBD",
+    "slug": "eoffice-cbd",
+    "version": "0.1.0",
+    "orientation": "portrait",
+    "userInterfaceStyle": "light",
+    "scheme": "eoffice",
+    "ios": {
+      "bundleIdentifier": "id.kopjas.eoffice.simulasi"
+    },
+    "android": {
+      "package": "id.kopjas.eoffice.simulasi"
+    },
+    "plugins": [
+      "expo-asset",
+      "expo-font"
+    ]
+  }
+}

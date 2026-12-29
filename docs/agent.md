@@ -7,8 +7,9 @@ Berkas ini berlaku untuk agen AI yang mengerjakan kode E-Office KOPJAS CBD. Baca
 - Membangun E-Office KOPJAS CBD untuk web responsif dan nantinya aplikasi HP.
 - Tahap 1 mencakup: identitas dan peran, penomoran MI, alur MI tiga Direksi sampai diterima divisi tujuan, pelacakan pengaju, pusat notifikasi, dan simulasi push.
 - Tahap 2 (surat masuk, surat keluar, PKS, arsip, monitoring) dan Tahap 3 (impor, rekonsiliasi, peralihan) tidak dikerjakan sebelum Tahap 1 lolos uji.
-- Stack yang disetujui: backend Go, frontend React, PostgreSQL. Jangan memakai Laravel atau mengganti stack tanpa keputusan baru dari Michael.
+- Stack yang disetujui: backend Go, frontend React untuk web, PostgreSQL, dan aplikasi HP di folder `mobile/`. Teknologi aplikasi HP adalah React Native dengan Expo, dipilih Michael pada 29 Desember 2026. Jangan memakai Laravel atau mengganti stack tanpa keputusan baru dari Michael.
 - Jangan membuat mikroservis.
+- Jangan membuat aplikasi HP sebagai halaman web yang dibungkus. Aplikasi HP dibuat sebagai aplikasi mobile di folder `mobile/` dengan teknologi yang sudah diputuskan.
 
 ## 2. Konvensi
 

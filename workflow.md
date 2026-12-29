@@ -13,8 +13,8 @@ Status saat ini: folder ini belum berisi kode dan belum menjadi repositori git. 
 
 ## 2. Pembangunan
 
-- Backend memakai Go dengan API berversi. Frontend memakai React yang responsif untuk ponsel dan memakai API yang sama.
-- Aplikasi HP Android dan iOS dibuat pada tahap berikutnya. Demo Tahap 1 memakai layar ponsel di web.
+- Backend memakai Go dengan API berversi. Frontend web memakai React yang responsif. Aplikasi HP di folder `mobile/` memakai API yang sama.
+- Aplikasi HP Android dan iOS adalah target utama pengalaman ponsel. Teknologinya React Native dengan Expo, dipilih Michael pada 29 Desember 2026. Build iOS membutuhkan Mac atau layanan build cloud. Editor yang disarankan: VS Code.
 - Kerjakan satu alur fungsional sampai utuh sebelum menambah modul lain. Alur pertama: login, permintaan nomor, MI tiga Direksi, PDF final, dan jejak audit.
 - Aturan proses ditempatkan terpisah dari handler HTTP dan tampilan.
 - Ikuti `docs/agent.md` untuk batasan dan konvensi.

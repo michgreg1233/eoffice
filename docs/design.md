@@ -8,10 +8,10 @@ Berkas ini menjelaskan desain Tahap 1. Angka dan nama pejabat yang tercantum ada
 - **PostgreSQL** untuk data. Penomoran memakai transaksi dengan baris penghitung terkunci.
 - **Antrean kerja** untuk pembuatan PDF dan pengiriman notifikasi. Antrean dapat memakai tabel PostgreSQL agar tidak menambah layanan.
 - **Penyimpanan berkas privat** dengan ID acak. Saat pengembangan memakai disk privat, dan kelak dapat diganti dengan penyimpanan kompatibel S3.
-- **Frontend React** responsif untuk web dan ponsel. Memakai API yang sama dengan aplikasi HP nanti.
+- **Frontend React** untuk web responsif (desktop dan tablet). Pengalaman utama di HP berada di aplikasi mobile, bukan di web. Frontend web memakai API yang sama dengan aplikasi HP.
 - **Notifikasi** lewat layanan yang dapat diganti. Demo memakai simulasi push.
 - **Aturan proses** berada di lapisan domain, terpisah dari handler HTTP dan tampilan.
-- **Aplikasi HP Android dan iOS** dibuat pada tahap berikutnya. React Native atau Flutter belum dipilih.
+- **Aplikasi HP Android dan iOS** adalah target utama pengalaman ponsel, dibuat di folder terpisah `mobile/`. Teknologinya **React Native dengan Expo** (dipilih Michael, 29 Desember 2026), dengan kode di `mobile/` (Expo SDK 52, React Native 0.76). Satu basis kode untuk Android dan iOS, memakai API yang sama dengan web. Build iOS membutuhkan Mac atau layanan build cloud. Editor yang disarankan: VS Code.
 - **Belum dipilih**: pustaka PDF, mekanisme autentikasi, dan teknologi antrean lanjutan. Dipilih saat pembangunan dimulai, lalu versinya dicatat.
 
 ## 2. Skema data (Tahap 1)
@@ -61,7 +61,7 @@ Acuan visual: Konsep_EOffice_CBD.pdf (v1.1, 28 Desember 2026).
 
 Warna: biru dongker sebagai warna utama, abu-abu untuk latar dan teks sekunder, aksen hijau kebiruan untuk status aktif. Tampilkan label teks untuk setiap status, bukan warna saja. Format tanggal Indonesia, zona Asia/Jakarta.
 
-**Layar ponsel (demo pertama):**
+**Layar ponsel (aplikasi mobile, demo pertama):**
 
 - Navigasi bawah: Beranda, Kotak Tugas, Pengajuan Saya, Notifikasi, Akun.
 - **Pengajuan Saya (akun pengaju)**: judul memo dan nomor; kartu status "1 dari 3 tanda tangan" dengan siapa yang ditunggu; daftar berurutan (nama, jabatan, keputusan, waktu WIB, catatan); langkah Divisi Keuangan ("Belum dikirim" atau "Terkirim"); tombol "Lihat riwayat pengajuan" yang memisahkan versi lama.
