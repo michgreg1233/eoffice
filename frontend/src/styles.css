@@ -1,0 +1,96 @@
+/* Warna sesuai konsep: biru dongker, abu-abu, aksen hijau kebiruan. */
+:root {
+  --dongker: #12304f;
+  --abu: #5b6670;
+  --abu-terang: #f2f5f7;
+  --aksen: #0f766e;
+  --aksen-terang: #e3f4f2;
+  font-family: system-ui, -apple-system, 'Segoe UI', Roboto, sans-serif;
+  color: #1d2630;
+  background: #ffffff;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+}
+
+.app {
+  display: flex;
+  flex-direction: column;
+  min-height: 100vh;
+  max-width: 480px;
+  margin: 0 auto;
+}
+
+.topbar {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 16px;
+  background: var(--dongker);
+  color: #ffffff;
+}
+
+.brand {
+  font-weight: 700;
+}
+
+.badge {
+  font-size: 12px;
+  padding: 4px 8px;
+  border-radius: 4px;
+  background: var(--aksen);
+  color: #ffffff;
+}
+
+.content {
+  flex: 1;
+  padding: 16px;
+}
+
+.content h1 {
+  margin: 8px 0 12px;
+  font-size: 22px;
+  color: var(--dongker);
+}
+
+.status {
+  color: var(--abu);
+  background: var(--aksen-terang);
+  padding: 12px;
+  border-radius: 8px;
+}
+
+.bottom-nav {
+  position: sticky;
+  bottom: 0;
+  display: grid;
+  grid-template-columns: repeat(5, 1fr);
+  background: var(--abu-terang);
+  border-top: 1px solid #d5dce2;
+}
+
+.nav-item {
+  min-height: 56px;
+  padding: 8px 4px;
+  border: 0;
+  background: transparent;
+  color: var(--abu);
+  font-size: 12px;
+  cursor: pointer;
+}
+
+.nav-item.active {
+  color: var(--dongker);
+  font-weight: 700;
+  box-shadow: inset 0 3px 0 var(--aksen);
+}
+
+.nav-item:focus-visible {
+  outline: 3px solid var(--aksen);
+  outline-offset: -3px;
+}

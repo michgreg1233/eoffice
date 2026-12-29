@@ -1,0 +1,24 @@
+# Dependensi dan keluaran build
+node_modules/
+frontend/dist/
+dist/
+backend/bin/
+*.exe
+*.test
+*.out
+
+# Rahasia dan konfigurasi lokal (jangan di-commit)
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+*.p12
+*.pfx
+credentials*.json
+secrets/
+
+# Berkas sistem dan log
+*.log
+.DS_Store
+Thumbs.db
